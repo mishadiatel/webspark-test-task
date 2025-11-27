@@ -1,26 +1,37 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --light-gray: #FAFAFA;
+  --gray: #C8C7C7;
+  --gray-2: #929292;
+  --gray-3: #DEDEDE;
+  --gray-4: #5F5F5F;
+  --gray-6: #ebebeb;
+  --white: #fff;
+  --white-67: #FFFFFFAB;
+  --blue: #3D8EDA;
+  --black: #000;
+
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-light-gray: var(--light-gray);
+  --color-white: var(--white);
+  --color-white-67: var(--white-67);
+  --color-gray: var(--gray);
+  --color-gray-2: var(--gray-2);
+  --color-gray-3: var(--gray-3);
+  --color-gray-4: var(--gray-4);
+  --color-gray-6: var(--gray-6);
+  --color-blue: var(--blue);
+  --color-black: var(--black);
+  --font-roboto: var(--font-roboto);
+  --font-montserrat: var(--font-montserrat);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  --breakpoint-sm: 438px;
+  --breakpoint-md: 636px;
+  --breakpoint-md1: 838px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
 }

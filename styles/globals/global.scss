@@ -1,0 +1,14 @@
+body {
+  font-family: var(--font-roboto); // equivalent to font-sans
+  font-size: 1rem;
+  background-color: var(--light-gray);
+}
+
+.container {
+  width: 868px;
+  max-width: 100%;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  margin-left: auto;
+  margin-right: auto;
+}
